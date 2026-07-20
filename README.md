@@ -95,7 +95,7 @@ JWT_SECRET=your_secret_key
 Email
 
 ```
-ali@gmail.com
+ghofran@gmail.com
 ```
 
 Password
